@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /teacher/
+Sitemap: https://abualbaraa-science.moaazbadr47.workers.dev/sitemap.xml
